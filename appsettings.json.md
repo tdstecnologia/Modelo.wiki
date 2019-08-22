@@ -1,0 +1,13 @@
+```javascript
+{
+  "ConnectionStrings": {
+    "AppConnection": "Host=localhost;Database=postgres;Username=postgres;Password=root"
+  },
+  "Logging": {
+    "LogLevel": {
+      "Default": "Warning"
+    }
+  },
+  "AllowedHosts": "*"
+}
+```
