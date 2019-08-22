@@ -6,6 +6,7 @@ public HomeController(AppContexto context)
     _context = context;
 }
 
+[HttpGet]
 public IActionResult Novo()
 {
   return View();
