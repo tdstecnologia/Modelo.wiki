@@ -1,0 +1,4 @@
+```html
+@using TDSTecnologia.Site.Core.Entities
+@addTagHelper *, Microsoft.AspNetCore.Mvc.TagHelpers
+```
