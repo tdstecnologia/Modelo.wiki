@@ -5,4 +5,17 @@ public HomeController(AppContexto context)
 {
     _context = context;
 }
+[HttpPost]
+[ValidateAntiForgeryToken]
+public async Task<IActionResult> Novo([Bind("Id,Nome,Descricao,QuantidadeAula,DataInicio")] Curso curso)
+{
+    if (ModelState.IsValid)
+    {
+        _context.Add(curso);
+        await _context.SaveChangesAsync();
+        return RedirectToAction(nameof(Index));
+    }
+    return View(curso);
+}
+
 ```
