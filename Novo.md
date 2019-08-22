@@ -1,0 +1,105 @@
+```html
+@model AspNetCoreMvcCrudPostgreSQL.Models.Curso
+
+@{
+    ViewData["Title"] = "Create";
+}
+
+<div>
+    <h1 class="text-center">Cadastro de Curso</h1>
+</div>
+<hr />
+<div class="row">
+    <div class="col-md-8 offset-2">
+        <form asp-action="Novo" enctype="multipart/form-data">
+            <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+            <div class="form-group">
+                <img src="#" name="arquivo" id="arquivo"  height="300" width="300" class="border border-secondary rounded" />
+            </div>
+            <div class="form-group">
+                <label asp-for="Banner" class="control-label"></label>
+                <input asp-for="Banner" type="file" class="form-control-file form-control-lg" name="arquivo" id="arquivo" onchange="CarregarImagem(this)" />
+                <span asp-validation-for="Banner" class="text-danger"></span>
+            </div>
+
+            <div class="form-group">
+                <label asp-for="Nome" class="control-label"></label>
+                <input asp-for="Nome" class="form-control" />
+                <span asp-validation-for="Nome" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="Descricao" class="control-label">Descrição</label>
+                <textarea asp-for="Descricao" class="form-control" rows="5"></textarea>
+                <span asp-validation-for="Descricao" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="QuantidadeAula" class="control-label">Nº de Aulas</label>
+                <input asp-for="QuantidadeAula" class="form-control" />
+                <span asp-validation-for="QuantidadeAula" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="DataInicio" class="control-label">Data Início</label>
+                <input asp-for="DataInicio" class="form-control" type="date" />
+                <span asp-validation-for="DataInicio" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="Turno" class="control-label"></label>
+                <select asp-for="Turno" class="form-control" asp-items="Html.GetEnumSelectList<DomTurno>()"></select>
+                <span asp-validation-for="Turno" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <input type="submit" value="Salvar" class="btn btn-primary" />
+            </div>
+        </form>
+        <div>
+            <a asp-action="Index">Voltar</a>
+        </div>
+    </div>
+</div>
+----------------------------------------------------------------------
+@model TDSTecnologia.Site.Core.Entities.Curso
+
+@{
+    ViewData["Title"] = "Create";
+}
+
+<div>
+    <h1 class="text-center">Cadastro de Curso</h1>
+</div>
+<hr />
+<div class="row">
+    <div class="col-md-8 offset-2">
+        <form asp-action="Novo">
+            <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+
+            <div class="form-group">
+                <label asp-for="Nome" class="control-label"></label>
+                <input asp-for="Nome" class="form-control" />
+                <span asp-validation-for="Nome" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="Descricao" class="control-label">Descrição</label>
+                <textarea asp-for="Descricao" class="form-control" rows="5"></textarea>
+                <span asp-validation-for="Descricao" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="QuantidadeAula" class="control-label">Nº de Aulas</label>
+                <input asp-for="QuantidadeAula" class="form-control" />
+                <span asp-validation-for="QuantidadeAula" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="DataInicio" class="control-label">Data Início</label>
+                <input asp-for="DataInicio" class="form-control" type="date" />
+                <span asp-validation-for="DataInicio" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <input type="submit" value="Salvar" class="btn btn-primary" />
+            </div>
+        </form>
+        <div>
+            <a asp-action="Index">Voltar</a>
+        </div>
+    </div>
+</div>
+
+```
