@@ -1,0 +1,43 @@
+```html
+<h1>Detalhes</h1>
+
+<div>
+    <hr />
+    <dl class="row">
+        <dt class="col-sm-2">
+            @Html.DisplayNameFor(model => model.Nome)
+        </dt>
+        <dd class="col-sm-10">
+            @Html.DisplayFor(model => model.Nome)
+        </dd>
+        <dt class="col-sm-2">
+            Descrição
+        </dt>
+        <dd class="col-sm-10">
+            @Html.DisplayFor(model => model.Descricao)
+        </dd>
+        <dt class="col-sm-2">
+            Nº de Aulas
+        </dt>
+        <dd class="col-sm-10">
+            @Html.DisplayFor(model => model.QuantidadeAula)
+        </dd>
+        <dt class="col-sm-2">
+            Início
+        </dt>
+        <dd class="col-sm-10">
+            @Html.DisplayFor(model => model.DataInicio)
+        </dd>
+        <dt class="col-sm-2">
+            @Html.DisplayNameFor(model => model.Turno)
+        </dt>
+        <dd class="col-sm-10">
+            @Html.DisplayFor(model => model.Turno)
+        </dd>
+    </dl>
+</div>
+<div>
+    <a asp-action="Alterar" asp-route-id="@Model.Id">Alterar</a> |
+    <a asp-action="Index">Voltar</a>
+</div>
+```
