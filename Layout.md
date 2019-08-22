@@ -1,0 +1,7 @@
+```hmtl
+<div class="container">
+    <main role="main" class="pb-3">
+         @RenderBody()
+    </main>
+ </div>
+```
