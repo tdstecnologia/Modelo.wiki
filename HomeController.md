@@ -5,6 +5,12 @@ public HomeController(AppContexto context)
 {
     _context = context;
 }
+
+public IActionResult Novo()
+{
+  return View();
+}
+
 [HttpPost]
 [ValidateAntiForgeryToken]
 public async Task<IActionResult> Novo([Bind("Id,Nome,Descricao,QuantidadeAula,DataInicio")] Curso curso)
