@@ -1,4 +1,14 @@
 ```c#
+public class HomeController : Controller
+{
+    public IActionResult Index()
+    {
+        return View();
+    }
+}
+```
+
+```c#
 private readonly AppContexto _context;
 
 public HomeController(AppContexto context)
