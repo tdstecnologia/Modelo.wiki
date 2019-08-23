@@ -1,4 +1,7 @@
 ```html
+<h1>Projeto TDS Tecnologia</h1> 
+```
+```html
 @model IEnumerable<TDSTecnologia.Site.Core.Entities.Curso>
 
 @{
