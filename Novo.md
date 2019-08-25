@@ -1,4 +1,6 @@
 ```html
+<form asp-action="Novo" enctype="multipart/form-data">
+
 <div class="form-group">
     <label for="arquivo" class="control-label"></label>
     <input type="file" class="btn btn-primary" name="arquivo" id="arquivo" />
