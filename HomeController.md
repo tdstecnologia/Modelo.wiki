@@ -1,4 +1,13 @@
 ```c#
+if (arquivo != null && arquivo.ContentType.ToLower().StartsWith("image/"))
+{
+    MemoryStream ms = new MemoryStream();
+    await arquivo.OpenReadStream().CopyToAsync(ms);
+    curso.Banner = ms.ToArray();
+}
+```
+
+```c#
 [HttpPost]
 [ValidateAntiForgeryToken]
 public async Task<IActionResult> Novo([Bind("Id,Nome,Descricao,QuantidadeAula,DataInicio,Turno,Banner")] Curso curso, IFormFile arquivo)
