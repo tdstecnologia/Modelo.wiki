@@ -1,4 +1,11 @@
 ```html
+<div class="form-group">
+    <label for="arquivo" class="control-label"></label>
+    <input type="file" class="btn btn-primary" name="arquivo" id="arquivo" />
+</div>
+```
+
+```html
 @model TDSTecnologia.Site.Core.Entities.Curso
 
 @{
