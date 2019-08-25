@@ -1,4 +1,26 @@
 ```c#
+[HttpPost]
+[ValidateAntiForgeryToken]
+public async Task<IActionResult> Novo([Bind("Id,Nome,Descricao,QuantidadeAula,DataInicio,Turno,Banner")] Curso curso, IFormFile arquivo)
+{
+    if (ModelState.IsValid)
+    {
+        if (arquivo == null || arquivo.ContentType.ToLower().StartsWith("image/"))
+        {
+            MemoryStream ms = new MemoryStream();
+            await arquivo.OpenReadStream().CopyToAsync(ms);
+            curso.Banner = ms.ToArray();
+
+            _context.Add(curso);
+            await _context.SaveChangesAsync();
+            return RedirectToAction(nameof(Index));
+        }
+    }
+    return View(curso);
+}
+```
+
+```c#
 public class HomeController : Controller
 {
     public IActionResult Index()
