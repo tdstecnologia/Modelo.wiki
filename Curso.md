@@ -30,6 +30,9 @@ public class Curso
 
     [Column("data_inicio")]
     public DateTime DataInicio { get; set; }
+
+    [Column("banner")]
+    public byte[] Banner { get; set; }
 }
 
 ```
