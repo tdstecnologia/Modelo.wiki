@@ -1,4 +1,34 @@
 ```c#
+public async Task<IActionResult> Index()
+{
+    List<Curso> cursos = await _context.CursoDao.ToListAsync();
+
+    cursos.ForEach(c =>
+    {
+        if (c.Banner != null)
+        {
+            c.BannerBase64 = "data:image/png;base64," + Convert.ToBase64String(c.Banner, 0, c.Banner.Length);
+        }
+    });
+
+    return View(cursos);
+}
+
+List<Curso> cursos = await _context.CursoDao.ToListAsync();
+
+cursos.ForEach(c =>
+{
+    if (c.Banner != null)
+    {
+        c.BannerBase64 = "data:image/png;base64," + Convert.ToBase64String(c.Banner, 0, c.Banner.Length);
+    }
+});
+
+return View(cursos);
+
+
+public string BannerBase64 { get; set; }
+
 if (arquivo != null && arquivo.ContentType.ToLower().StartsWith("image/"))
 {
     MemoryStream ms = new MemoryStream();
