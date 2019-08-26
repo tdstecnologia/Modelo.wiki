@@ -1,4 +1,8 @@
 ```c#
+[Column("turno")]
+public DomTurno Turno { get; set; }
+```
+```c#
 public class Curso
 {
     public int Id { get; set; }
