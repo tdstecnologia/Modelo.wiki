@@ -1,3 +1,44 @@
+`_context.Update(curso);`
+```c#
+_context.Update(curso);
+_context.Entry<Curso>(curso).Property(c => c.Banner).IsModified = false;
+public async Task<IActionResult> Alterar(int id, [Bind("Id,Nome,Descricao,QuantidadeAula,DataInicio,Turno")]
+
+<div class="form-group">
+    <label asp-for="Turno" class="control-label"></label>
+    <select asp-for="Turno" class="form-control">
+        @foreach (DomTurno turno in Enum.GetValues(typeof(DomTurno)))
+        {
+            if (Model.Turno.Equals(turno))
+            {
+                <option selected="selected" value="@turno.ToString()">@turno.Descricao()</option>
+            }
+            else
+            {
+                <option value="@turno.ToString()">@turno.Descricao()</option>
+            }
+        }
+    </select>
+    <span asp-validation-for="Turno" class="text-danger"></span>
+</div>
+```
+
+```c#
+public async Task<IActionResult> Novo([Bind("Id,Nome,Descricao,QuantidadeAula,DataInicio,Turno")]
+```
+
+```#html
+<div class="form-group">
+    <label asp-for="Turno" class="control-label"></label>
+    <select asp-for="Turno" class="form-control">
+        @foreach (DomTurno turno in Enum.GetValues(typeof(DomTurno)))
+        {
+            <option value="@turno.ToString()">@turno.Descricao()</option>
+        }
+    </select>
+    <span asp-validation-for="Turno" class="text-danger"></span>
+</div>
+```
 ```html
 <form asp-action="Novo" enctype="multipart/form-data">
 
