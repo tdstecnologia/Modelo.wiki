@@ -1,3 +1,35 @@
+```html
+<div class="card-footer text-muted" style="padding : 0px; height:50px;">
+    <table class="table table-bordered">
+        <tr>
+            <td>@Model.Turno.Descricao()</td>
+            <td>@Model.QuantidadeAula <small>Aulas</small></td>
+            <td>@Model.DataInicio.ToString("dd/MM/yyyy")</td>
+        </tr>
+    </table>
+</div>
+
+
+<div class="card-footer text-muted" style="min-height:50px;">
+    <div class="row">
+        <div class="col-4 col-sm-4 col-md-4 border-right">@Model.Turno.Descricao()</div>
+        <div class="col-4 col-sm-4 col-md-4 border-right">@Model.QuantidadeAula <small>Aulas</small></div>
+        <div class="col-4 col-sm-4 col-md-4" style="padding-right:0px;"><small>@Model.DataInicio.ToString("dd/MM/yyyy")</small></div>
+    </div>
+</div>
+
+
+<div class="col-sm-6 col-md-4" style="margin-top:10px;">
+
+<div class="col-sm-6 col-md-6 col-lg-4" style="margin-top:10px;">
+
+<div class="col-12 col-lg-8 offset-lg-2">
+
+<div class="col-12">
+
+<input type="file"  class="btn btn-primary form-control" name="arquivo" id="arquivo" onchange="CarregarImagem(this)" />
+```
+
 `_context.Update(curso);`
 ```c#
 _context.Update(curso);
