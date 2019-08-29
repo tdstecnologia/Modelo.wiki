@@ -1,4 +1,12 @@
 ```c#
+cursos.ForEach(c =>
+{
+    if (c.Banner != null)
+    {
+        c.BannerBase64 = "data:image/png;base64," + Convert.ToBase64String(c.Banner, 0, c.Banner.Length);
+    }
+});
+
 public class CursoRespository : BasicRepository
 {
     public CursoRespository(AppContexto context) : base(context)
