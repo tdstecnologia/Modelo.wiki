@@ -1,4 +1,8 @@
 ```c#
+List<Curso> cursos = await _cursoRespository.ListarTodos();
+
+return View(cursos);
+
 public HomeController(AppContexto context, CursoRespository cursoRespository)
 {
     _context = context;
