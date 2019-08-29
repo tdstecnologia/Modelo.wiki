@@ -1,4 +1,12 @@
 ```c#
+public HomeController(AppContexto context, CursoRespository cursoRespository)
+{
+    _context = context;
+    _cursoRespository = cursoRespository;
+}
+
+private readonly CursoRespository _cursoRespository;
+
 public async Task<IActionResult> Index()
 {
     List<Curso> cursos = await _context.CursoDao.ToListAsync();
