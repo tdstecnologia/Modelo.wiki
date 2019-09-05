@@ -1,4 +1,10 @@
 ```c#
+services.AddScoped<PermissaoService, PermissaoService>();
+```
+
+```c#
+services.AddScoped<PermissaoService, PermissaoService>();
+
 app.UseAuthentication();
 
 public IConfiguration Configuration { get; }
