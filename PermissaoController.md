@@ -1,4 +1,30 @@
 ```c#
+[HttpGet]
+public IActionResult Novo()
+{
+    return View("Novo");
+}
+
+[HttpPost]
+[ValidateAntiForgeryToken]
+public async Task<IActionResult> Novo([Bind("Descricao,Name")] Permissao permissao)
+{
+    if (ModelState.IsValid)
+    {
+        bool existePermissao = await _permissaoService.ExistePermissao(permissao.Name);
+
+        if (!existePermissao)
+        {
+            permissao.NormalizedName = permissao.Name.ToUpper();
+            await _permissaoService.Salvar(permissao);
+            return RedirectToAction("Novo", "Permissao");
+        }
+    }
+    return View(permissao);
+}
+```
+
+```c#
 List<Permissao> permissoes = _permissaoService.ListarTodos();
 return View("Index", permissoes);
 ```
