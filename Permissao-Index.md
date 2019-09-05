@@ -1,3 +1,10 @@
+```html
+<input asp-for="ConcurrencyStamp"  type="hidden" />
+
+
+<a asp-action="Alterar" asp-route-id="@item.Id" class="btn btn-outline-primary btn-sm" data-toggle="tooltip" data-placement="top" title="Atualizar Permissão"><i class="far fa-edit"></i></a> &nbsp;
+```
+
 ```javascript
 <partial name="_ModalExclusao" />
 
