@@ -1,4 +1,6 @@
 ```c#
+app.UseAuthentication();
+
 public IConfiguration Configuration { get; }
 
 public Startup(IConfiguration configuration)
