@@ -7,6 +7,18 @@ public class UsuarioController : Controller
     {
         _usuarioService = usuarioService;
     }
+}
+```
+
+```c#
+public class UsuarioController : Controller
+{
+
+    private readonly UsuarioService _usuarioService;
+    public UsuarioController(UsuarioService usuarioService)
+    {
+        _usuarioService = usuarioService;
+    }
 
     public async Task<IActionResult> Logout()
     {
