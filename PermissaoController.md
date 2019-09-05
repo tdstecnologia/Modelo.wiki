@@ -1,4 +1,10 @@
 ```c#
+List<Permissao> permissoes = _permissaoService.ListarTodos();
+return View("Index", permissoes);
+```
+
+
+```c#
 public class PermissaoController : Controller
 {
     private readonly PermissaoService _permissaoService;
