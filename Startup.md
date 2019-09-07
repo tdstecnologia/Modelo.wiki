@@ -1,4 +1,10 @@
 ```c#
+services.AddIdentity<Usuario, Permissao>()
+                            .AddDefaultUI(UIFramework.Bootstrap4)
+                            .AddEntityFrameworkStores<AppContexto>();
+```
+
+```c#
 services.AddScoped<PermissaoService, PermissaoService>();
 ```
 
