@@ -1,4 +1,6 @@
 ```html
+<div class="container">
+
 <ul class="nav navbar-nav navbar-right">
     @await Html.PartialAsync("_LoginPartial.cshtml")
 </ul>
