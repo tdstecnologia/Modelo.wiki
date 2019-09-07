@@ -1,4 +1,8 @@
-```#html
+```html
+<ul class="nav navbar-nav navbar-right">
+    @await Html.PartialAsync("_LoginPartial.cshtml")
+</ul>
+
 <img src="~/imagens/logo-tds.png" width="60" height="30" alt="" />
 ```
 
