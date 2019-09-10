@@ -1,4 +1,13 @@
 ```c#
+public List<Curso> PesquisarPorNomeDescricao(string texto)
+{
+    List<Curso> cursos = _cursoRespository.PesquisarPorNomeDescricao(texto);
+
+    return cursos;
+}
+
+
+
 public IPagedList<Curso> ListarComPaginacao(int? pagina)
 {
     return _cursoRespository.ListarComPaginacao(pagina); ;
