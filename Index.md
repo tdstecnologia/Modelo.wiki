@@ -1,3 +1,10 @@
+```c#
+@if (Model.CursosComPaginacao.TotalItemCount > 0)
+{
+    @await Html.PartialAsync("_CardPaginacaoCursoPartial.cshtml", Model.CursosComPaginacao);
+}
+```
+
 ```
 <input type="file" class="btn btn-primary" name="arquivo" id="arquivo"/>
 ```
