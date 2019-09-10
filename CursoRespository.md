@@ -1,8 +1,4 @@
 ```c#
-public IPagedList<Curso> ListarComPaginacao(int? pagina)
-{
-    return _cursoRespository.ListarComPaginacao(pagina); ;
-}
 
 
 public IPagedList<Curso> ListarComPaginacao(int? pagina)
