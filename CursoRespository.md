@@ -1,6 +1,12 @@
 ```c#
 public IPagedList<Curso> ListarComPaginacao(int? pagina)
 {
+    return _cursoRespository.ListarComPaginacao(pagina); ;
+}
+
+
+public IPagedList<Curso> ListarComPaginacao(int? pagina)
+{
     int numeroPagina = (pagina ?? 1);
     IPagedList<Curso> cursosPaginacao = _context.CursoDao.ToPagedList( numeroPagina, Parametros.ITENS_POR_PAGINA);
     return cursosPaginacao;
