@@ -1,4 +1,9 @@
 ```c#
+public IPagedList<Curso> ListarComPaginacao(int? pagina)
+{
+    return _cursoRespository.ListarComPaginacao(pagina); ;
+}
+
 public class CursoService : BasicService
 {
 private readonly CursoRespository _cursoRespository;
