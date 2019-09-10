@@ -1,4 +1,34 @@
+
 ```c#
+public IActionResult Index(int? pagina)
+{
+    IPagedList<Curso> cursos = _cursoService.ListarComPaginacao(pagina);
+    var viewModel = new CursoViewModel
+    {
+        CursosComPaginacao = cursos
+    };
+    return View(viewModel);
+}
+
+int? pagina
+
+public IActionResult Index(int? pagina)
+{
+IPagedList<Curso> cursos = _cursoService.ListarComPaginacao(pagina);
+var viewModel = new CursoViewModel
+{
+    CursosComPaginacao = cursos
+};
+return View(viewModel);
+}
+```
+
+
+
+
+
+```c#
+
 List<Curso> cursos = await _cursoRespository.ListarTodos();
 
 return View(cursos);
