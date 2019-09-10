@@ -1,3 +1,24 @@
+```c#
+public IActionResult PesquisarCurso(CursoViewModel pesquisa)
+{
+    if (pesquisa.Texto != null && !String.IsNullOrEmpty(pesquisa.Texto))
+    {
+        List<Curso> cursos = _cursoService.PesquisarPorNomeDescricao(pesquisa.Texto);
+        var viewModel = new CursoViewModel
+        {
+            Cursos = cursos
+        };
+        return View("Index", viewModel);
+    }
+    else
+    {
+        return RedirectToAction(nameof(Index));
+    }
+}
+```
+
+
+
 
 ```c#
 public IActionResult Index(int? pagina)
