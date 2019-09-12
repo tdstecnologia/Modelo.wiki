@@ -1,4 +1,8 @@
 ```c#
+public class HomeController : AppAbstractController
+
+AddMensagemSucesso("Curso Cadastrado");
+
 public class AppAbstractController : Controller
 {
     public void AddMensagemAlerta(string msg)
