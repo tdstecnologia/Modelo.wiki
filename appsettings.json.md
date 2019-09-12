@@ -1,4 +1,10 @@
 ```javascript
+"Logging": {
+  "LogLevel": {
+    "Default": "Debug"
+  }
+}
+
 {
   "ConnectionStrings": {
     "AppConnection": "Host=localhost;Database=postgres;Username=postgres;Password=root"
