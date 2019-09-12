@@ -1,4 +1,22 @@
 ```c#
+_logger.LogInformation("ARQUIVO Construtor: " + Configuration.GetValue<string>("Arquivo"));
+
+_logger.LogInformation("AMBIENTE: " + env.EnvironmentName);
+
+private readonly ILogger<HomeController> _logger;
+
+public HomeController(CursoService cursoService, ILogger<HomeController> logger)
+{
+    _cursoService = cursoService;
+    _logger = logger; ;
+}
+
+_logger.LogInformation("Listagem de cursos...");
+
+
+
+
+
 public IActionResult PesquisarCurso(CursoViewModel pesquisa)
 {
     if (pesquisa.Texto != null && !String.IsNullOrEmpty(pesquisa.Texto))
