@@ -1,4 +1,6 @@
 ```c#
+services.Configure<GoogleReCaptcha>(Configuration.GetSection("GoogleReCaptcha"));
+
 services.AddLogging();
 services.AddSingleton<ILoggerFactory, LoggerFactory>();
 ```
