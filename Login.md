@@ -49,4 +49,7 @@
         <div class="g-recaptcha" data-sitekey="@GoogleReCaptcha.Value.SiteKey"></div>
     </div>
 </section>
+
+<script src="https://www.google.com/recaptcha/api.js" async defer></script>
+
 ```
