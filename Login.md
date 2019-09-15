@@ -26,6 +26,11 @@
                 <input asp-for="Senha" class="form-control" type="password" />
                 <span asp-validation-for="Senha" class="text-danger"></span>
             </div>
+            <section class="row justify-content-center">
+                <div class="form-group">
+                    <div class="g-recaptcha" data-sitekey="@GoogleReCaptcha.Value.SiteKey"></div>
+                </div>
+            </section>
             <section class="row justify-content-center mb-5">
                 <div class="form-group">
                     <input type="submit" value="Entrar" class="btn btn-primary btn-lg" />
@@ -38,4 +43,10 @@
     </div>
 </div>
 
+
+<section class="row justify-content-center">
+    <div class="form-group">
+        <div class="g-recaptcha" data-sitekey="@GoogleReCaptcha.Value.SiteKey"></div>
+    </div>
+</section>
 ```
