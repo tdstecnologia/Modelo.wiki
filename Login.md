@@ -1,4 +1,7 @@
 ```html
+@using Microsoft.Extensions.Options;
+@using TDSTecnologia.Site.Infrastructure.Integrations.Google;
+@inject IOptions<GoogleReCaptcha> GoogleReCaptcha;
 @model TDSTecnologia.Site.Web.ViewModels.LoginViewModel
 
 @{
